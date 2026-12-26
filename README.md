@@ -21,3 +21,7 @@ Lancer `E_Recrutement.exe` depuis la racine du dépôt, à côté du dossier `Da
 ## Auteurs
 
 TP réalisé par Merhab Abderraouf et Abdelkebir Achraf, sous la supervision de Mme Temglit Nacéra.
+
+## Licence
+
+Code sous licence [MIT](LICENSE). L'énoncé appartient à l'ESI.
